@@ -20,7 +20,7 @@ O instalador não está assinado digitalmente, por isso o Windows (SmartScreen) 
 
 ## Atualizações
 
-A aplicação procura uma versão nova uma vez por dia na última Release deste repositório. Só a instala quando carregas no botão, depois de confirmar a assinatura e o SHA-256. A procura automática pode ser desligada nas Definições.
+A aplicação procura uma versão nova ao abrir e uma vez por dia na última Release deste repositório. A partir da versão 1.2.9, instala-a sozinha, em segundo plano, depois de confirmar a assinatura e o SHA-256, e só quando estás sem usar o rato nem o teclado há 3 minutos e sem janelas de diálogo abertas. A aplicação fecha e volta a abrir na bandeja, e os teus grupos e definições mantêm-se. Se a instalação falhar, a aplicação mostra a pergunta com as novidades. A opção "Atualizar automaticamente" pode ser desligada nas Definições, e o botão "Procurar agora" pergunta sempre antes de instalar. As versões anteriores à 1.2.9 perguntam antes de instalar.
 
 ## Privacidade
 
