@@ -2,6 +2,29 @@
 
 Este repositório guarda só os instaladores do **Group Volume Manager**, uma aplicação para Windows que junta programas em grupos e muda o volume de cada grupo com atalhos e com as teclas de volume do teclado.
 
+## Novidades
+
+A versão atual e as duas anteriores, tal como na janela das novidades da aplicação.
+
+### Versão 1.2.13 (30/12/2026)
+
+**Adicionado**
+
+- Nas Definições, o botão «Reportar um erro» abre uma issue no GitHub já preenchida com a versão, o Windows e o registo de erros sem dados pessoais, para a poderes rever e enviar.
+
+### Versão 1.2.12 (30/12/2026)
+
+**Melhorado**
+
+- Por dentro: o arranque da aplicação passou a ter testes automáticos. Não muda nada no que vês.
+
+### Versão 1.2.11 (29/12/2026)
+
+**Melhorado**
+
+- Depois de instalar ou atualizar, a aplicação abre no ecrã com a janela das novidades, mesmo quando se atualiza sozinha.
+- Quando mudas o volume de uma aplicação no Windows, o cartão do grupo mostra o volume real de cada aplicação e, se todas ficarem iguais, o volume do grupo acompanha.
+
 ## Requisitos
 
 - Windows 10 (versão 1809 ou mais recente) ou Windows 11, de 64 bits.
@@ -22,9 +45,15 @@ O instalador não está assinado digitalmente, por isso o Windows (SmartScreen) 
 
 A aplicação procura uma versão nova ao abrir e uma vez por dia na última Release deste repositório. A partir da versão 1.2.9, instala-a sozinha, em segundo plano, depois de confirmar a assinatura e o SHA-256, e só quando estás sem usar o rato nem o teclado há 3 minutos e sem janelas de diálogo abertas. A aplicação fecha e volta a abrir no ecrã, com as novidades, e os teus grupos e definições mantêm-se. Se a instalação falhar, a aplicação mostra a pergunta com as novidades. A opção "Atualizar automaticamente" pode ser desligada nas Definições, e o botão "Procurar agora" pergunta sempre antes de instalar. As versões anteriores à 1.2.9 perguntam antes de instalar.
 
+## Reportar um erro
+
+Nas Definições, o botão "Reportar um erro" (a partir da versão 1.2.13) abre uma janela onde descreves o problema e vês tudo o que vai ser enviado: a tua descrição, a versão da aplicação, a versão do Windows e os avisos e erros mais recentes do registo. O botão "Abrir no GitHub" abre uma issue já preenchida no navegador. Ao abrir, o texto segue para a página do GitHub, mas nada fica publicado até confirmares no GitHub.
+
+Precisas de uma conta no GitHub, e a issue fica pública. No registo, o nome de utilizador, a pasta pessoal, o nome do PC e os emails são trocados por marcadores. Revê o texto antes de o enviares.
+
 ## Privacidade
 
-Os grupos e as definições ficam no teu PC, em `%APPDATA%\GroupVolumeManager`. A aplicação só contacta o GitHub, para procurar e transferir versões novas, e não envia dados teus.
+Os grupos e as definições ficam no teu PC, em `%APPDATA%\GroupVolumeManager`. A aplicação só contacta o GitHub, para procurar e transferir versões novas, e não envia dados teus sozinha. Um relatório de erro só segue para o GitHub quando carregas em "Abrir no GitHub".
 
 ## Código
 
